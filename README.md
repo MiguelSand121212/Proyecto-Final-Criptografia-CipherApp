@@ -1,3 +1,7 @@
+# Hecha por:
+Juarez Loo Perla Ethiel
+Sandoval Serrano José Miguel
+
 # Cifra
 
 Cifra es un laboratorio de criptografía de escritorio en Java Swing. Cifra y descifra texto UTF-8 e imágenes y dibuja el recorrido de los primeros bloques con los valores de la operación.
