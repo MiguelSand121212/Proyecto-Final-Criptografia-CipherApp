@@ -1,5 +1,5 @@
 # Hecha por:
-Juarez Loo Perla Ethiel
+Juarez Loo Perla Ethiel y 
 Sandoval Serrano José Miguel
 
 # Cifra
