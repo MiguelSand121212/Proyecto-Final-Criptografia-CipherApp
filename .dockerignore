@@ -1,0 +1,10 @@
+**
+!src/
+!src/main/
+!src/main/java/
+!src/main/java/cripto/
+!src/main/java/cripto/**
+src/main/java/cripto/panel/
+src/main/java/cripto/Main.java
+!docker/
+!docker/Dockerfile

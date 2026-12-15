@@ -1,0 +1,24 @@
+name: cipherapp
+services:
+  laboratorio:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    ports:
+      - "${CIPHER_IP:-127.0.0.1}:${CIPHER_PUERTO:-8743}:8743"
+    volumes:
+      - datos:/datos
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    mem_limit: 768m
+    logging:
+      options:
+        max-size: "5m"
+        max-file: "3"
+volumes:
+  datos:
